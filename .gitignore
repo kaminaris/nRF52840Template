@@ -1,0 +1,10 @@
+.pio
+.idea
+CMakeListsPrivate.txt
+CMakeLists.txt
+cmake-build-*/ 
+bootloader.bin
+/*.bin
+combined*
+app.zip
+nrfutil.exe
